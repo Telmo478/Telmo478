@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm Telmo Almeida, hope your doing great!
+Telmo Almeida is my name, hope your doing great!
 
 I'm an IT student at ISTEC
 At the moment i'm learning and improving my HTML and Python skills
